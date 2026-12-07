@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-07",
+  "updated": "2026-12-07",
   "profileUrl": "https://scholar.google.com/citations?user=tn1nAw0AAAAJ&hl=en",
   "yearRange": [
     2018,
@@ -4042,19 +4042,22 @@
       "publicationDate": "2026-11-06",
       "publicationStatus": "published",
       "inventorySource": {
-        "kind": "publisher-verified CV supplement",
+        "kind": "Google Scholar (merged publisher-verified CV supplement)",
         "cvUrl": "https://www.jinliu.org/CV.pdf?v=cef589b90232",
-        "checked": "2026-11-07",
-        "scholarStatus": "Not yet listed in the complete 32-record public profile checked on 7 November 2026; retain this published record and merge by DOI when indexed."
+        "checked": "2026-12-07",
+        "scholarStatus": "Now listed in the complete 33-record public profile checked on 7 December 2026. The exact reviewed title and publisher DOI 10.1088/1748-9326/aebbdd match existing inventory record 32; merge the Scholar listing rather than adding a duplicate. All 32 previously reviewed Scholar citation IDs remain present.",
+        "reviewNote": "Fresh Crossref metadata confirms the same title, publication date and all 16 author ORCIDs. Retain the previously publisher/PDF-verified publication-time affiliation addresses, person IDs, root organisations and counts; no new collaborator or regional affiliation is added by Scholar indexing."
       },
       "sourceUrls": [
         "https://iopscience.iop.org/article/10.1088/1748-9326/aebbdd",
         "https://iopscience.iop.org/article/10.1088/1748-9326/aebbdd/pdf",
-        "https://api.crossref.org/works/10.1088%2F1748-9326%2Faebbdd"
+        "https://api.crossref.org/works/10.1088%2F1748-9326%2Faebbdd",
+        "https://scholar.google.com/citations?user=tn1nAw0AAAAJ&hl=en&pagesize=100",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tn1nAw0AAAAJ&citation_for_view=tn1nAw0AAAAJ:e5wmG9Sq2KIC"
       ],
-      "scholarUrl": "https://scholar.google.com/citations?user=tn1nAw0AAAAJ&hl=en",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tn1nAw0AAAAJ&citation_for_view=tn1nAw0AAAAJ:e5wmG9Sq2KIC",
       "countingEligible": true,
-      "countingNote": "Publisher-verified published article supplied in the updated CV before Google Scholar indexing. Reuse existing coauthor identities by exact ORCID. Count all publication-time affiliations as printed, including Stephen Swearer at UWA and Runjie Yuan at both Monash and Melbourne.",
+      "countingNote": "Publisher-verified published article first supplied in the updated CV before Google Scholar indexing; its Scholar listing was merged into this same record on 7 December 2026 without adding a duplicate. Reuse existing coauthor identities by exact ORCID. Count all publication-time affiliations as printed, including Stephen Swearer at UWA and Runjie Yuan at both Monash and Melbourne.",
       "unknowns": [],
       "authors": [
         {

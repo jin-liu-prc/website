@@ -28,6 +28,4 @@ email: 'jin.liu.prc@gmail.com'
 highlight_name: true
 ---
 
-I am a research fellow at the University of Melbourne. My current research focuses on wave–mangrove interactions and hybrid living shorelines for coastal protection. I combine SWAN and XBeach modelling with field measurements in New South Wales to study these coastal systems.
-
-My research spans coastal engineering, physical oceanography, air–sea interactions and nature-based solutions, with a focus on ocean waves, ocean circulation, sea surface temperature and mesoscale eddies.
+I am an honorary fellow at the University of Melbourne. My research spans coastal engineering, physical oceanography, air–sea interactions and nature-based solutions, with a focus on ocean waves, ocean circulation, sea surface temperature and mesoscale eddies.

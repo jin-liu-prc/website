@@ -3,7 +3,7 @@ title: Dr. Jin Liu
 first_name: Jin
 last_name: Liu
 superuser: true
-role: Research fellow, University of Melbourne
+role: Honorary fellow, University of Melbourne
 social:
   - icon: researchgate
     icon_pack: fab

@@ -16,7 +16,7 @@ social:
     link: https://orcid.org/0000-0001-7415-3729
   - icon: linkedin
     icon_pack: fab
-    link: https://www.linkedin.com/in/jin-liu-791ab9132/
+    link: https://www.linkedin.com/in/dr-jin-liu/
   - icon: unimelb
     image: /icons/unimelb.png
     label: University of Melbourne profile
